@@ -4,7 +4,7 @@ If this happen please scroll up and see what went wrong.. then if something is m
 
 **So this script has been tested in :** `Ovh Servers, Hetzner Servers, DopeHosting Servers.`
 
-Servers has been with minimal packages. However script by himself will install most of packages. So lets start.
+However script by himself will install most of packages. So lets start.
 
 Everytime when you get a new vps (fresh installation) you need to update/upgrade your packages after this a reboot is needed!
 ```bash
