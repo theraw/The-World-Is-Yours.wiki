@@ -18,8 +18,8 @@ apt-get update; apt-get install git -y; lsb_release -a
 
 Clone repo and start installation.
 ```bash
-sudo -i; cd ~/
-git clone https://github.com/theraw/The-World-Is-Yours.git nginx
+sudo -i
+cd ~/; git clone https://github.com/theraw/The-World-Is-Yours.git nginx
 cd nginx/; chmod +x *
 ./install
 ```
