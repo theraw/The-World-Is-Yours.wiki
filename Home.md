@@ -10,7 +10,12 @@ Ok? Ready?
 
 Start with 
 1 . Installation
+
 2 . 
+
 3 . 
+
 5 . 
+
 5 . 
+
